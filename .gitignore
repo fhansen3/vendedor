@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.env
+.env.*
+*.key
+*.pem
+**/*serviceAccount*.json
+**/*service-account*.json
+**/*service_account*.json
+**/*credentials*.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

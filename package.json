@@ -1,0 +1,32 @@
+{
+  "name": "firebase-whatsapp-analyzer",
+  "version": "1.0.0",
+  "description": "Sistema para analizar chats de WhatsApp desde Firebase y calificar vendedores con OpenAI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start-secret": "node index-secret.js",
+    "dev": "nodemon index.js",
+    "debug": "node index-secret.js --debug",
+    "test-connection": "node -e \"require('./firebase-config-secret').FirebaseSecretConfig.prototype.testConnection.call(new (require('./firebase-config-secret').FirebaseSecretConfig)())\""
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.1",
+    "openai": "^4.20.1",
+    "dotenv": "^16.3.1",
+    "moment": "^2.29.4",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "firebase",
+    "whatsapp",
+    "openai",
+    "vendedores",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT"
+}
