@@ -263,7 +263,7 @@ USO:
 CONFIGURACIÓN:
   1. Crea un archivo .env con:
      FIREBASE_DATABASE_URL=https://bases-efsi-default-rtdb.firebaseio.com/
-     FIREBASE_DATABASE_SECRET=aWZL37FfrieEhLnCGI3d3vJj4keu9MVm6ogDjSJv
+     FIREBASE_DATABASE_SECRET=tu_database_secret_aqui
      OPENAI_API_KEY=tu_openai_api_key_aqui
      HOURS_BACK=1
 
